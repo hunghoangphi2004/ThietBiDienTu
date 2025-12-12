@@ -1,0 +1,10 @@
+<div class="filter-status">
+    @foreach ($filterStatus as $item)
+        <button 
+            class="btn btn-sm ml-1 btn-outline-success {{ $item['class'] }}"
+            button-status="{{ $item['status'] }}"
+        >
+            {{ $item['name'] }}
+        </button>
+    @endforeach
+</div>

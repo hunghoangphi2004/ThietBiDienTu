@@ -1,0 +1,23 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class ForgotPassword extends Model
+{
+    use HasFactory;
+
+    protected $table = 'forgot_passwords';
+
+    protected $fillable = [
+        'email',
+        'otp',
+        'expire_at',
+    ];
+
+    protected $casts = [
+        'expire_at' => 'datetime',
+    ];
+}

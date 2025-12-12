@@ -1,0 +1,3 @@
+<div class="box-head">
+    <h2 class="inner-title">{{ $title }}</h2>
+</div>
